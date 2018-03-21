@@ -1,5 +1,3 @@
-# Definition of Game
-
 ## Framework/Program Structure
 
 Right away, the program will be structured in the following way: The game is always running in a Server/Client-Mode to better prepare for a later addition of a multiplayer mode.
