@@ -6,6 +6,23 @@ We will have a local game server that runs in the background and manages shared 
 
 The Client will connect to the local server, much like a website frontend connects to a backend. It will receive the aforementioned information from the server and render it to create the game environment for the player to interact with. If anything is changed by the player, e.g. a structure is placed, the changes are transmitted back to the server so the change can be propagated to all players.
 
+The client and server will be separate models.
+
+* In single player mode the client starts the server as subprocess.
+* Server is always authorative and holds the state of the game, the client only displays it
+* All events are sent as request to the server and are only valid when confirmed by the server (persisted in the game state)
+* plain udp socket connection
+* Game state is held in an object, changes are sent to the clients
+* each client has an own thread, requests are handled in a queue
+* server sends game status updates of the state object to the client
+* client-server heartbeats synchronising the hash of the game state
+* server sends hashes of important state information for each client
+* client confirms health state
+* last few (small number/ amount of time) changes are cached an may be reapplied otherwise the whole state is sent again
+* the server has an internal "tick" which triggers update for ressource calculation etc.
+* per tick amount x of ressource is produced and player state is updated
+* tick trigger is an element of the main game logic and independent of the client threads
+
 ## User Interface
 
 ## Setting
