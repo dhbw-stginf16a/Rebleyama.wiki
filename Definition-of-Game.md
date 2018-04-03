@@ -58,6 +58,7 @@ The buildings are grouped by category (building ressources, foodstuffs, accomoda
     * crops (realistic or not realistic? event idea: find some alien vegetable species randomly on your field -> you are able to cultivate it now)
     * orchards (realistic or not realistic? same event as above)
     * cattle (stable, alien cattle)
+	
     | category | building ressources | foodstuffs | accomodations | military |
     | --- | --- | --- | --- | --- |
     | basic | [basic \| building ressources](#basic_buildingressources) | [basic \| foodstuffs](#basic_foodstuffs) | [basic \| accomodations](#basic_accomodations) | [basic \| military](#basic_military) |
