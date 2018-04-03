@@ -23,7 +23,7 @@ The client and server will be separate models.
 Every tile has a contet menu that shows the available for this specific tile, depending on the type and buildings in its proximity.
 
 ## Setting
-In the year 2418, you lead a few brave souls on a journey through space to colonize a far-away earth-like planet. While trying to land on this foreign rock, your crew loses control over the craft and has to initiate the emergency landing procedure. As the ship hits the ground, the beacon is damaged and your FTL connection to earth is lost.
+In the year 2418, you are part of the few brave souls that set out on a journey through space to colonize a far-away earth-like planet. While trying to land on this foreign rock, your crew loses control over the craft and has to initiate the emergency landing procedure. As the ship hits the ground, the beacon is damaged and your FTL connection to earth is lost.
 Fortunately the ship's computer is still intact. It can synthesize a lot of technologies, as long as it is provided with the basic materials needed for their construction.
 You set out to to collect first resources and repair the beacon, to restore contact with earth, as this is your only chance to get more advanced blueprints and request more colonists.
 In the meantime it is your goal to claim this world as your own by building Farms, Accomodations and Defense systems.
@@ -52,7 +52,7 @@ The buildings are grouped by category (building ressources, foodstuffs, accomoda
         
 * Enemies: 
 	* Who is the single player enemy?
-		Non-humaniod life form.
+		Non-humaniod life form. Green, scaly skin
     * issue: fighting system: weapons acquisition: , who is the enemy (in single player mode)?
 
 * Fighting:
@@ -116,25 +116,39 @@ The buildings are grouped by category (building ressources, foodstuffs, accomoda
     * Need certain amount of food per minute. Type of food is not relevant. All food items are stored in the same building (warehouse??). 
 		- Possibility for advanced gaming: Different types of food keep sated differently.
     * People are equal at start (villager). To train them buildings are needed.
+* Events
+	* Unlock new vegetables, fruit and huntable/ domesticable(?) animals -> unlock mounted soldiers
+	* Random decision making events. Some affect game play (earn extra resources), some don't and only exist for an enhanced gaming experience.
 
 ## Story
-Rebleyama – A new horizon
+### Rebleyama – A new horizon
 Last Log Book Entry of the OSS Stellar-Hope
 “This is Captain Jordan T. Kick. We are about to reach an unexplored class M planet. We are currently 3.51 light years away from the Yodanian Nebula. Our hails haven’t been answered and all scans indicate no humanoid life forms present on the surface. We are currently in the middle of the necessary preparations for a shuttle landing. First officer Chuba and science officer Tanner will be leading the expedition. If everything is as indicated by the surface scan, we can expect to begin the preparations and tests for a possible colonization process presently.
-Following is all the known information about the unexplored planet - our alarmist Willy Wheat lovingly named it ‘Rebleyama’ -as a summarized extract from Mr Tanners report:
+Following is all the known information about the unexplored planet - our medical assistant Willy Wheat lovingly named it ‘Rebleyama’ -as a summarized extract from Mr Tanners report:
 -    The planet is class M which qualifies it for the possibility of human life forms.
 -    60% of the planet is water, whereas the rest is sand, stone, different ores and a variety of flora.
 -    No human life forms have been detected through initial scans.
+
 As we speak the landing party is… 
 RED ALERT. COMPUTER TO CAPTAIN KICK. A SEVERE SYSTEM MALFUNCTION HAS BEEN DETECTED.  I REPAT SHIP WENT TO RED ALERT. SEVERE SYSTEM MALFUNCTION. PLEASE ENGAGE IN EVACUATION. RED ALERT. SYSTEMS ARE FAILING. EMERGENCY LANDING SUGESTED.”
 
-“That’s all we have” Someone from your small crew says looking at you with tears in their eyes. You don’t recognise his face, but you heard enough about the young and eager new ensign. Standing in front of you is Willy Wheat one of the ten sole survivors of a crew of fifty brave men and women. “What are we supposed to do?”
+“That’s all we have” Someone from your small crew says looking at you with tears in their eyes. You don’t recognise his face, but you heard enough about the young and eager new medical recruit. Standing in front of you is Willy Wheat one of the fifty sole survivors of a crew of a three hundred brave men and women. “What are we supposed to do?”
 “We, Mr Wheat, will continue the mission” Another voice says. The man speaking up stands taller than all the other men and women gathered next to your broken and partially burned out ship. “We were send here to explore and colonize. And we will do so until we can establish a connection back to earth. As the highest ranking officer the command falls to me, so from now on you will report to me.” His back was straight and you strongly suspected a military background even from before his time as a high-ranking Sky Explorer. This man was trained to stay calm and in control.
 The new acting captain looked at everyone in your small remaining crew. His stance was strict, yet his eyes softened. “My name is Marvin Reynold and I promise I will get us all home.”
 
 Story after that: Tutorial process with Reynold as help follows. End if Tutorial: Large attack of aliens. Reynold gets killed. Protagonist gets voted new leader of the colony. Free play mode begins.
-* Events
-	* Unlock new vegetables, fruit and huntable/ domesticable(?) animals -> unlock mounted soldiers
-	* Random decision making events. Some affect game play (earn extra resources), some don't and only exist for an enhanced gaming experience.
+### Events
+* Alien Fruit:
+	- Granana, looks like banana but grows upwards is bright purple and contains seeds comparable to a pomegranate
+	- Sunberry, grows only during the ‘summer’, yellow
+	- Shadow-Pom: Grey and hard paring, looks yuck on the outside, grows in ground, beige flesh tastes bitter-sweet
+* Alien Veggie:
+	- Daucorn: Green leaves around eatable fruit, comparable to corn, fruit is orange and has an earth-like, carrot taste
+	- Peporinas: Medium sized vegetable with hard paring, pulp is blood-red and firm. Makes great soups, ‘Blood Pot’.	
+    - Blue-blossomed Pumpkin: Blossoms bright blue, however fruit itself is more green-grey. Grows smaller than earth pumpkins. Peatiness.
+* Alien Animlas:
+	- Cowgaroo: Horned kangaroo that produces milk and has spotted fur
+    - "Horse": Built like an earth horse, however it's taller and loves to bite. Carnivore!
+
 ## AI/Bots
 Whenever a building is placed, it scans its surroundings for tiles it can use. It does this in regular time intervals. In addition, the tile has a property to remember which building to contact for foraging, mining etc.
