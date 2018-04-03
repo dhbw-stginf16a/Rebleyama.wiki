@@ -21,7 +21,7 @@ The client and server will be separate models.
 * tick trigger is an element of the main game logic and independent of the client threads
 
 ## User Interface
-Every tile has a contet menu that shows the available for this specific tile, depending on the type and buildings in its proximity.
+Every tile has a context menu that shows the available for this specific tile, depending on the type and buildings in its proximity.
 ## Setting
 In the year 2418, you lead a few brave souls on a journey through space to colonize a far-away earth-like planet. While trying to land on this foreign rock, your crew loses control over the craft and has to initiate the emergency landing procedure. As the ship hits the ground, the beacon is damaged and your FTL connection to earth is lost.
 Fortunately the ship's computer is still intact. It can synthesize a lot of technologies, as long as it is provided with the basic materials needed for their construction.
@@ -46,22 +46,21 @@ The buildings are grouped by category (building ressources, foodstuffs, accomoda
     * Icons:
         * wood
         * stone
-        * food (issue: different icons for different food types? also: effects of different types? -> food dynamics in general)
+        * food (issue: different icons for different food types?)
         * ores (one symbol with different colors + coal)
         
-* Units:
-    * Settlers
-    * Soldiers (different sprites for different units)
 * Enemies: 
+	*Who is the single player enemy?
+		None-humaniod life form.
     * issue: fighting system: weapons acquisition, who is the enemy (in single player mode)?
 * Buildings
     * crops (realistic or not realistic? event idea: find some alien vegetable species randomly on your field -> you are able to cultivate it now)
     * orchards (realistic or not realistic? same event as above)
     * cattle (stable, alien cattle)
 	
-    | category | building ressources | foodstuffs | accomodations | military |
+    | category | building resources | foodstuffs | accommodations | military |
     | --- | --- | --- | --- | --- |
-    | basic | [basic \| building ressources](#basic_buildingressources) | [basic \| foodstuffs](#basic_foodstuffs) | [basic \| accomodations](#basic_accomodations) | [basic \| military](#basic_military) |
+    | basic | [basic \| building resources](#basic_buildingressources) | [basic \| foodstuffs](#basic_foodstuffs) | [basic \| accommodations](#basic_accomodations) | [basic \| military](#basic_military) |
     | intermediary |  |  |  |  |
     | advanced |  |  |  |  |
      ### basic \| building resources <a text="basic_buildingressources"></a>
@@ -71,6 +70,7 @@ The buildings are grouped by category (building ressources, foodstuffs, accomoda
     ### basic \| foodstuffs <a text="basic_foodstuffs"></a>
      * farm (different coloring roof e.g.)
      * hunter's hut
+	 * storage/warehouse???
     ### basic \| accommodations <a text="basic_accomodations"></a>
     * basic wooden hut
     ### basic \| military <a text="basic_military"></a>
@@ -83,9 +83,13 @@ The buildings are grouped by category (building ressources, foodstuffs, accomoda
     <a text="advanced_accomodations"></a>
     <a text="intermediary_military"></a>
     <a text="advanced_military"></a>
-    
+	
+* Units:
+    * Settlers
+    * Soldiers (different sprites for different units) 
 * Units (Behavior):
-    * Need certain amount of food per minute
+    * Need certain amount of food per minute. Type of food is not relevant. All food items are stored in the same building (warehouse??). 
+		- Possibility for advanced gaming: Different types of food keep sated differently.
     * People are equal at start (villager). To train them buildings are needed.
 ## Story
 Rebleyama – A new horizon
@@ -103,5 +107,8 @@ RED ALERT. COMPUTER TO CAPTAIN KICK. A SEVERE SYSTEM MALFUNCTION HAS BEEN DETECT
 The new acting captain looked at everyone in your small remaining crew. His stance was strict, yet his eyes softened. “My name is Marvin Reynold and I promise I will get us all home.”
 
 Story after that: Tutorial process with Reynold as help follows. End if Tutorial: Large attack of aliens. Reynold gets killed. Protagonist gets voted new leader of the colony. Free play mode begins.
+* Events
+	* Unlock new vegetables, fruit and huntable animals
+	* Random decision making events. Some affect game play (earn extra resources), some don't and only exist for an enhanced gaming experience.
 ## AI/Bots
 Whenever a building is placed, it scans its surroundings for tiles it can use. It does this in regular time intervals. In addition, the tile has a property to remember which building to contact for foraging, mining etc.
