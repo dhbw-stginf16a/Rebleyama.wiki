@@ -52,7 +52,7 @@ The buildings are grouped by category (building ressources, foodstuffs, accomoda
         
 * Enemies: 
 	* Who is the single player enemy?
-		Non-humaniod life form. Green, scaly skin
+		Non-humaniod life form. Green, scaly skin. Their colour leads to the first assumption that they are some kind of reptile life form. This proves wrong later on though. This alien species lives entirely off water and sunlight. Essentially they are a kind of sentient, thinking and highly dangerous plant. They bleed viscous-gooy yellow, looking something like a mix between honey and resin.
     * issue: fighting system: weapons acquisition: , who is the enemy (in single player mode)?
 
 * Fighting:
