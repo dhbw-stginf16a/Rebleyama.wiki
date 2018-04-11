@@ -10,7 +10,7 @@ libGDX
 
 
 Contributors:
-DHBW Stuttgart STGINF16A
+DHBW Stuttgart STGINF16A, 
 Ivan Bogicevic
 
 
